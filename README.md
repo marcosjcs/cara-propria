@@ -10,7 +10,7 @@
 
 Cara de IA não é falta de enfeite. É falta de decisão.
 
-[deidegraca.com.br](https://deidegraca.com.br) · [mamaevireidev.com.br](https://mamaevireidev.com.br) · [@mongarde_](https://x.com/mongarde_)
+[deidegraca.com.br](https://deidegraca.com.br) · [mamaevireidev.com.br](https://mamaevireidev.com.br) · [@mongarde](https://x.com/mongarde)
 
 ![Claude Code](https://img.shields.io/badge/Claude_Code-skill-d97757?style=flat-square)
 ![Codex](https://img.shields.io/badge/Codex-compat%C3%ADvel-111?style=flat-square)
@@ -33,7 +33,7 @@ Cara de IA não é falta de enfeite. É falta de decisão.
 
 A cara-propria é grátis para sempre. O pedágio é outro, e não custa nada:
 
-1. Seguir o **[@mongarde_](https://x.com/mongarde_)** no X.
+1. Seguir o **[@mongarde](https://x.com/mongarde)** no X.
 2. Cadastrar o seu projeto no ranking do **[mamaevireidev.com.br](https://mamaevireidev.com.br)**.
 3. Dar uma força ao **[Clara Finance](https://github.com/cesaroeduardo/clara-finance?utm_source=mamaevireidev&utm_medium=ranking&utm_campaign=clara-finance&mvd_cid=zVTQdltE9CLQS7Yf)**, projeto de um amigo (uma estrela já ajuda).
 4. Dar uma olhada no **[deidegraca.com.br](https://deidegraca.com.br)**: lá estão os outros projetos abertos e o que eu vendo.
@@ -275,7 +275,7 @@ More open-source projects by the author: **[deidegraca.com.br](https://deidegrac
 ---
 
 <div align="center">
-<sub>MIT · feito por <a href="https://x.com/mongarde_">@mongarde_</a> · <a href="https://deidegraca.com.br">deidegraca.com.br</a> · <a href="https://mamaevireidev.com.br">mamaevireidev.com.br</a></sub>
+<sub>MIT · feito por <a href="https://x.com/mongarde">@mongarde</a> · <a href="https://deidegraca.com.br">deidegraca.com.br</a> · <a href="https://mamaevireidev.com.br">mamaevireidev.com.br</a></sub>
 </div>
 
 ## Bugs e PRs
